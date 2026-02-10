@@ -1,0 +1,6 @@
+{
+  "base_url": "http://localhost:11434",
+  "extraction_model": "gpt-oss:20b",
+  "structure_model": "gpt-oss:20b",
+  "default_model": "gpt-oss:20b"
+}

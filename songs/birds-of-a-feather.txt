@@ -1,0 +1,84 @@
+---
+title: Birds of a Feather
+artist: Billie Eilish
+key: D
+capo:
+layout: compact
+notes: "Pre-Chorus*: 2nd time: \"Might not be long...\" (no \"It\"), adds \"Don't wanna say goodbye\" (D7M). Final Chorus: Chorus with Chorus 2 lines interleaved as backing vocals, then Outro."
+structure: "Verse 1 -> Chorus -> Pre-Chorus -> Chorus 2 -> Verse 2 -> Pre-Chorus* -> Final Chorus -> Outro"
+side_by_side:
+  - ["Verse 1", "Verse 2"]
+---
+
+[Verse 1]
+                D7M
+I want you to stay
+                  B2(7)
+'Til I'm in the grave
+             Em7
+'Til I rot away, dead and buried
+                 A7(4)      A7
+'Til I'm in the casket you carry
+                      D7M
+If you go, I'm goin' too, uh
+                      B2(7)
+'Cause it was always you (Alright)
+                     Em7
+And if I'm turnin' blue
+Please don't save me
+                 A7(4)           A7
+Nothin' left to lose without my baby
+
+[Verse 2]
+               D7M
+I want you to see, hmm
+                 B2(7)
+How you look to me, hmm
+                Em7
+You wouldn't believe if I told ya
+                    A7(4)
+You would keep the compliments I throw ya
+                        D7M
+But you're so full of shit, uh
+                B2(7)
+Tell me it's a bit, oh
+                  Em7
+Say you don't see it, your mind's polluted
+                A7(4)          A7
+Say you wanna quit, don't be stupid
+
+[Chorus]
+D7M
+    Birds of a feather, we should stick together
+    B2(7)
+I know, I said I'd never think I wasn't better alone
+Em7
+    Can't change the weather, might not be forever
+       A7(4)
+But if it's forever, it's even better
+
+[Pre-Chorus]
+D7M                                   B2(7)
+    And I don't know what I'm cryin' for
+                                Em7
+I don't think I could love you more
+                                 A7(4)
+It might not be long, but, baby, I
+
+[Chorus 2]
+                                   D7M
+I'll love you 'til the day that I die
+                     B2(7)
+'Til the day that I die
+                         Em7
+'Til the light leaves my eyes
+                     A7(4)
+'Til the day that I die
+
+[Outro]
+D7M                        B2(7)
+    I knew you in another life
+                               Em7
+You had that same look in your eyes
+                              A7(4)
+I love you, don't act so surprised

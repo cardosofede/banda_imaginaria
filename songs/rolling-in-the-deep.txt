@@ -1,0 +1,40 @@
+---
+title: Rolling in the Deep
+artist: Adele
+key: Cm
+capo:
+layout: standard
+notes:
+---
+
+[Progression: Main Chords]
+Cm - Gm - Bb - Ab - G7
+
+[Verse]
+Cm
+There's a fire starting in my heart
+Gm                              Bb
+Reaching a fever pitch and it's bringing me out the dark
+Cm
+Finally, I can see you crystal clear
+Gm                           Bb
+Go ahead and sell me out and I'll lay your ship bare
+
+[Pre-Chorus]
+Ab                      Bb
+See how I'll leave with every piece of you
+Gm                          G7
+Don't underestimate the things that I will do
+
+[Chorus]
+Cm        Bb
+We could have had it all
+Ab               Bb
+Rolling in the deep
+Cm                    Bb
+You had my heart inside of your hand
+Ab                  Bb       Cm
+And you played it to the beat
+
+[Progression: Bridge]
+Ab - Bb - Cm (build intensity)

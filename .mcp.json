@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chordsheet": {
+      "type": "stdio",
+      "command": "/Users/dman/.local/bin/uv",
+      "args": ["--directory", "/Users/dman/Documents/banda_imaginaria", "run", "chordsheet-mcp"]
+    }
+  }
+}

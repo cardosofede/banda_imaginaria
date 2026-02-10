@@ -1,0 +1,47 @@
+---
+title: I'm Not the Only One
+artist: Sam Smith
+key: Ab (G shape)
+capo: 1st fret
+layout: standard
+notes:
+---
+
+[Tab: Intro (Fingerpicking)]
+   G              B7    Em    C
+E|-------------------------7-------3---3---3---|
+B|------3--3-------------8-8-x--8--8---8---8---|
+G|-3h4-----4--4---8-8--x-9-9-x--9--9---9---9---|
+D|---------5------7-7--x-9---x--10-10--10------|
+A|---------x-----------x-7---x--3--3---x-------|
+E|-3-------x------7-7--x---------------x-------|
+
+[Verse]
+G  B7        Em          C
+  You and me we made a vow
+G      B7       Em      C
+  For better or for worse
+G    B7           Em            C
+  I can't believe you let me down
+          G             D9     G
+But the proof's in the way it hurts
+
+[Chorus]
+     G  B7       Em  C
+You say     I'm crazy
+       G              B7             Em   C
+Cause you don't think I know what you've done
+      G  B7      Em  D9  C
+But when     you call me  baby
+    G              D7(9)  G
+I know I'm not the only   one
+
+[Bridge]
+C                       G
+  I have loved you for many years
+ B7                  Em   D9
+Maybe I am just not enough
+C                            G
+  You've made me realise my deepest fear
+    D7(9)
+By lying and tearing us up

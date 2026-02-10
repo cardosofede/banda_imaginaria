@@ -1,0 +1,47 @@
+---
+title: Baby One More Time
+artist: Ed Sheeran (Acoustic Cover)
+key: D#m (+9)
+capo:
+layout: standard
+notes:
+---
+
+[Progression: Main]
+D#m7 - A# - F# - G#m7 - A#m7
+
+[Verse]
+D#m7              A#                  F#
+Oh baby baby, how was I supposed to know
+     G#m7              A#m7
+That something wasn't right here
+D#m7            A#                     F#
+Oh baby baby, I shouldn't have let you go
+    G#m7               A#m7
+And now you're out of sight, yeah
+
+[Pre-Chorus]
+D#m7                     A#
+Show me how you want it to be
+        F#                 G#m7       A#m7
+Tell me baby cuz I need to know now, oh because
+
+[Chorus]
+D#m7             A#
+My loneliness is killin' me (and I)
+F#               G#m7          A#m7
+I must confess I still believe (still believe)
+D#m7                      A#
+When you're not with me I lose my mind
+          F#    G#m7        A#m7
+Give me a sign, hit me baby one more time
+
+[Bridge]
+B                 C#                     B   C#
+Oh pretty baby, I shouldn't have let you go
+        D#m7                A#            F#
+I must confess that my loneliness is killin' me now
+          G#m7               A#m7 B       C#
+Don't you know I still believe, and you will be here
+                 B           G#m7     A#m7
+So give me a sign, hit me baby one more time

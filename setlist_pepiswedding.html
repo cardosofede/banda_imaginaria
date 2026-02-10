@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banda Imaginaria - #PepisWedding Setlist</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            font-size: 12pt;
+            line-height: 1.5;
+            color: #222;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 15mm;
+            }
+
+            .song-page {
+                page-break-after: always;
+                page-break-inside: avoid;
+                min-height: auto;
+            }
+
+            .song-page:last-child {
+                page-break-after: auto;
+            }
+        }
+
+        .song-page {
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+        }
+
+        .song-number {
+            font-size: 12pt;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .song-title {
+            font-size: 26pt;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: #111;
+        }
+
+        .artist {
+            font-size: 14pt;
+            color: #555;
+            font-style: italic;
+        }
+
+        .key-info {
+            margin-top: 8px;
+            font-size: 11pt;
+            color: #333;
+            font-weight: 700;
+        }
+
+        .key-info span {
+            padding: 3px 10px;
+            margin: 0 5px;
+        }
+
+        .section {
+            margin: 15px 0;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 12pt;
+            color: #444;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 4px 0;
+            display: inline-block;
+        }
+
+        .chords {
+            font-family: 'Roboto Mono', monospace;
+            font-weight: 700;
+            color: #c41e3a;
+            font-size: 11pt;
+        }
+
+        .lyrics {
+            font-family: 'Roboto Mono', monospace;
+            white-space: pre-wrap;
+            font-size: 11pt;
+            line-height: 1.6;
+        }
+
+        .chord-line {
+            color: #c41e3a;
+            font-weight: 700;
+        }
+
+        .progression {
+            font-family: 'Roboto Mono', monospace;
+            padding: 4px 0;
+            margin: 5px 0;
+            font-size: 12pt;
+        }
+
+        .notes {
+            font-size: 10pt;
+            color: #666;
+            font-style: italic;
+            margin-top: 10px;
+            padding: 8px;
+            background: #f9f9f9;
+            border-left: 3px solid #ddd;
+        }
+
+        .inline-progressions {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .inline-progressions .section {
+            margin: 10px 0;
+        }
+
+        .song-content {
+            display: flex;
+            gap: 20px;
+        }
+
+        .song-main {
+            flex: 1;
+        }
+
+        .song-notes {
+            width: 120px;
+            min-width: 120px;
+            border-left: 2px solid #ddd;
+            padding-left: 15px;
+            font-size: 9pt;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .song-notes .note-title {
+            font-weight: 700;
+            font-size: 8pt;
+            text-transform: uppercase;
+            color: #999;
+            margin-bottom: 10px;
+        }
+
+        .cover-page {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .cover-page h1 {
+            font-size: 36pt;
+            margin-bottom: 20px;
+        }
+
+        .cover-page h2 {
+            font-size: 24pt;
+            color: #c41e3a;
+            margin-bottom: 40px;
+        }
+
+        .cover-page .setlist {
+            text-align: left;
+            font-size: 14pt;
+            line-height: 2;
+        }
+
+        .cover-page .setlist li {
+            list-style: none;
+        }
+
+        .cover-page .setlist li::before {
+            content: counter(song) ". ";
+            counter-increment: song;
+            font-weight: 700;
+            color: #c41e3a;
+        }
+
+        .cover-page .setlist {
+            counter-reset: song;
+        }
+
+        /* Compact layout for dense songs */
+        .compact {
+            padding: 10px !important;
+        }
+
+        .compact .header {
+            margin-bottom: 4px;
+            padding-bottom: 2px;
+        }
+
+        .compact .song-title {
+            font-size: 20pt;
+            margin-bottom: 2px;
+        }
+
+        .compact .artist {
+            font-size: 11pt;
+        }
+
+        .compact .key-info {
+            margin-top: 3px;
+            font-size: 10pt;
+        }
+
+        .compact .section {
+            margin: 2px 0;
+        }
+
+        .compact .section-title {
+            font-size: 8pt;
+            margin-bottom: 0;
+            padding: 1px 0;
+        }
+
+        .compact .lyrics {
+            font-size: 9pt;
+            line-height: 1.15;
+        }
+
+        .compact .chord-line {
+            font-size: 9pt;
+        }
+
+        .compact .notes {
+            font-size: 8pt;
+            padding: 4px 8px;
+            margin-top: 4px;
+        }
+
+        .compact .page-notes {
+            font-size: 9pt;
+            color: #666;
+            border-top: 1px solid #ddd;
+            padding-top: 5px;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- COVER PAGE -->
+<div class="song-page cover-page">
+    <h1>Banda Imaginaria</h1>
+    <h2>#PepisWedding</h2>
+    <ol class="setlist">
+        <li>Can't Help Falling in Love - Elvis Presley</li>
+        <li>Payphone - Maroon 5 (+2)</li>
+        <li>Baby One More Time - Ed Sheeran</li>
+        <li>Birds of a Feather - Billie Eilish</li>
+        <li>Perfecta - Miranda!</li>
+        <li>I Want It That Way - Backstreet Boys</li>
+        <li>I'm Not the Only One - Sam Smith</li>
+        <li>Rolling in the Deep - Adele</li>
+        <li>Blank Space / Stand By Me - Imagine Dragons (Final)</li>
+        <li>Riptide - Vance Joy</li>
+    </ol>
+</div>
+
+<!-- SONG 1 -->
+<div class="song-page">
+    <div class="header">
+        <div class="song-number">Song 1 of 10</div>
+        <div class="song-title">Can't Help Falling in Love</div>
+        <div class="artist">Elvis Presley</div>
+        <div class="key-info"><span>Key: D</span> <span>Capo: 2nd fret (C form)</span></div>
+    </div>
+
+    <div class="song-content">
+    <div class="song-main">
+    <div class="section">
+        <div class="section-title">Verse 1</div>
+        <div class="lyrics"><span class="chord-line">D    F#m  Bm  Bm/A</span>
+Wise men  say
+<span class="chord-line">      G     D/F#  A/E  A</span>
+Only fools rush   in
+<span class="chord-line">    G  A     Bm</span>
+But I can't help
+<span class="chord-line"> G          D/A  A7   D  D/A</span>
+Falling in love with you</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse 2</div>
+        <div class="lyrics"><span class="chord-line">  D   F#m  Bm  Bm/A</span>
+Shall I  stay
+<span class="chord-line">          G  D/F#  A7/E  A</span>
+Would it be  a    sin
+<span class="chord-line">   G  A     Bm</span>
+If I can't help
+<span class="chord-line"> G          D/A  A7   D   D/A</span>
+Falling in love with you?</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Bridge</div>
+        <div class="lyrics"><span class="chord-line"> F#m           C#7</span>
+Like a river flows
+<span class="chord-line"> F#m           C#7</span>
+Surely to the sea
+<span class="chord-line"> F#m            C#7</span>
+Darling, so it goes
+<span class="chord-line"> F#m        B7               Em  A7</span>
+Some things    are meant to be</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse 3</div>
+        <div class="lyrics"><span class="chord-line"> D    F#m  Bm  Bm/A</span>
+Take my   hand
+<span class="chord-line">          G    D/F#  A7/E  A</span>
+Take my whole life  too
+<span class="chord-line">    G  A     Bm</span>
+For I can't help
+<span class="chord-line"> G          D/A  A7   D  D/A</span>
+Falling in love with you
+<span class="chord-line">    G  A     Bm</span>
+For I can't help
+<span class="chord-line"> G          D/A  A7   D  D/A  D</span>
+Falling in love with you</div>
+    </div>
+
+    </div>
+    <div class="song-notes">
+        <div class="note-title">Notas</div>
+    </div>
+    </div>
+</div>
+
+<!-- SONG 2 -->
+<div class="song-page">
+    <div class="header">
+        <div class="song-number">Song 2 of 10</div>
+        <div class="song-title">Payphone</div>
+        <div class="artist">Maroon 5 ft. Wiz Khalifa</div>
+        <div class="key-info"><span>Key: B (+2 = C#)</span> <span>Capo: none</span></div>
+    </div>
+
+    <div class="song-content">
+    <div class="song-main">
+    <div class="section">
+        <div class="section-title">Main Progression (All Sections)</div>
+        <div class="progression">E9 - B - G#m7 - F#4</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse</div>
+        <div class="lyrics"><span class="chord-line">E9                    B</span>
+I'm at a payphone trying to call home
+<span class="chord-line">G#m7                        F#4</span>
+All of my change I spent on you
+<span class="chord-line">E9                    B</span>
+Where have the times gone, baby it's all wrong
+<span class="chord-line">G#m7                        F#4</span>
+Where are the plans we made for two</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus</div>
+        <div class="lyrics"><span class="chord-line">E9                B</span>
+If happy ever after did exist
+<span class="chord-line">G#m7                     F#4</span>
+I would still be holding you like this
+<span class="chord-line">E9                     B</span>
+All those fairy tales are full of shit
+<span class="chord-line">G#m7                   F#4</span>
+One more stupid love song, I'll be sick</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Pre-Chorus</div>
+        <div class="lyrics"><span class="chord-line">E9        B         G#m7      F#4</span>
+Yeah, I, I know it's hard to remember
+The people we used to be...</div>
+    </div>
+
+    </div>
+    <div class="song-notes">
+        <div class="note-title">Notas</div>
+    </div>
+    </div>
+</div>
+
+<!-- SONG 3 -->
+<div class="song-page">
+    <div class="header">
+        <div class="song-number">Song 3 of 10</div>
+        <div class="song-title">Baby One More Time</div>
+        <div class="artist">Ed Sheeran (Acoustic Cover)</div>
+        <div class="key-info"><span>Key: D#m (+9)</span></div>
+    </div>
+
+    <div class="song-content">
+    <div class="song-main">
+    <div class="section">
+        <div class="section-title">Main Progression</div>
+        <div class="progression">D#m7 - A# - F# - G#m7 - A#m7</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse</div>
+        <div class="lyrics"><span class="chord-line">D#m7              A#                  F#</span>
+Oh baby baby, how was I supposed to know
+<span class="chord-line">     G#m7              A#m7</span>
+That something wasn't right here
+<span class="chord-line">D#m7            A#                     F#</span>
+Oh baby baby, I shouldn't have let you go
+<span class="chord-line">    G#m7               A#m7</span>
+And now you're out of sight, yeah</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Pre-Chorus</div>
+        <div class="lyrics"><span class="chord-line">D#m7                     A#</span>
+Show me how you want it to be
+<span class="chord-line">        F#                 G#m7       A#m7</span>
+Tell me baby cuz I need to know now, oh because</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus</div>
+        <div class="lyrics"><span class="chord-line">D#m7             A#</span>
+My loneliness is killin' me (and I)
+<span class="chord-line">F#               G#m7          A#m7</span>
+I must confess I still believe (still believe)
+<span class="chord-line">D#m7                      A#</span>
+When you're not with me I lose my mind
+<span class="chord-line">          F#    G#m7        A#m7</span>
+Give me a sign, hit me baby one more time</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Bridge</div>
+        <div class="lyrics"><span class="chord-line">B                 C#                     B   C#</span>
+Oh pretty baby, I shouldn't have let you go
+<span class="chord-line">        D#m7                A#            F#</span>
+I must confess that my loneliness is killin' me now
+<span class="chord-line">          G#m7               A#m7 B       C#</span>
+Don't you know I still believe, and you will be here
+<span class="chord-line">                 B           G#m7     A#m7</span>
+So give me a sign, hit me baby one more time</div>
+    </div>
+
+    </div>
+    <div class="song-notes">
+        <div class="note-title">Notas</div>
+    </div>
+    </div>
+</div>
+
+<!-- SONG 4 -->
+<div class="song-page compact">
+    <div class="header">
+        <div class="song-number">Song 4 of 10</div>
+        <div class="song-title">Birds of a Feather</div>
+        <div class="artist">Billie Eilish</div>
+        <div class="key-info"><span>Key: D</span></div>
+    </div>
+
+    <div style="text-align: center; font-size: 9pt; color: #555; margin-bottom: 5px; font-style: italic;">
+        Verse 1 → Chorus → Pre-Chorus → Chorus 2 → Verse 2 → Pre-Chorus* → Final Chorus → Outro
+    </div>
+
+    <div style="display: flex; gap: 12px;">
+        <div style="flex: 1; min-width: 0;">
+            <div class="section">
+                <div class="section-title">Verse 1</div>
+                <div class="lyrics"><span class="chord-line">                D7M</span>
+I want you to stay
+<span class="chord-line">                  B2(7)</span>
+'Til I'm in the grave
+<span class="chord-line">             Em7</span>
+'Til I rot away, dead and buried
+<span class="chord-line">                 A7(4)      A7</span>
+'Til I'm in the casket you carry
+<span class="chord-line">                      D7M</span>
+If you go, I'm goin' too, uh
+<span class="chord-line">                      B2(7)</span>
+'Cause it was always you (Alright)
+<span class="chord-line">                     Em7</span>
+And if I'm turnin' blue
+Please don't save me
+<span class="chord-line">                 A7(4)           A7</span>
+Nothin' left to lose without my baby</div>
+            </div>
+        </div>
+        <div style="flex: 1; min-width: 0;">
+            <div class="section">
+                <div class="section-title">Verse 2</div>
+                <div class="lyrics"><span class="chord-line">               D7M</span>
+I want you to see, hmm
+<span class="chord-line">                 B2(7)</span>
+How you look to me, hmm
+<span class="chord-line">                Em7</span>
+You wouldn't believe if I told ya
+<span class="chord-line">                    A7(4)</span>
+You would keep the compliments I throw ya
+<span class="chord-line">                        D7M</span>
+But you're so full of shit, uh
+<span class="chord-line">                B2(7)</span>
+Tell me it's a bit, oh
+<span class="chord-line">                  Em7</span>
+Say you don't see it, your mind's polluted
+<span class="chord-line">                A7(4)          A7</span>
+Say you wanna quit, don't be stupid</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus</div>
+        <div class="lyrics"><span class="chord-line">D7M</span>
+    Birds of a feather, we should stick together
+<span class="chord-line">    B2(7)</span>
+I know, I said I'd never think I wasn't better alone
+<span class="chord-line">Em7</span>
+    Can't change the weather, might not be forever
+<span class="chord-line">       A7(4)</span>
+But if it's forever, it's even better</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Pre-Chorus</div>
+        <div class="lyrics"><span class="chord-line">D7M                                   B2(7)</span>
+    And I don't know what I'm cryin' for
+<span class="chord-line">                                Em7</span>
+I don't think I could love you more
+<span class="chord-line">                                 A7(4)</span>
+It might not be long, but, baby, I</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus 2</div>
+        <div class="lyrics"><span class="chord-line">                                   D7M</span>
+I'll love you 'til the day that I die
+<span class="chord-line">                     B2(7)</span>
+'Til the day that I die
+<span class="chord-line">                         Em7</span>
+'Til the light leaves my eyes
+<span class="chord-line">                     A7(4)</span>
+'Til the day that I die</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Outro</div>
+        <div class="lyrics"><span class="chord-line">D7M                        B2(7)</span>
+    I knew you in another life
+<span class="chord-line">                               Em7</span>
+You had that same look in your eyes
+<span class="chord-line">                              A7(4)</span>
+I love you, don't act so surprised</div>
+    </div>
+
+    <div class="notes">
+        <strong>Pre-Chorus*:</strong> 2nd time: "Might not be long..." (no "It"), adds "Don't wanna say goodbye" (D7M)<br>
+        <strong>Final Chorus:</strong> Chorus with Chorus 2 lines interleaved as backing vocals, then Outro
+    </div>
+
+    <div class="page-notes"></div>
+</div>
+
+<!-- SONG 5 -->
+<div class="song-page compact">
+    <div class="header">
+        <div class="song-number">Song 5 of 10</div>
+        <div class="song-title">Perfecta</div>
+        <div class="artist">Miranda!</div>
+        <div class="key-info"><span>Key: C</span></div>
+    </div>
+
+    <div style="text-align: center; font-size: 9pt; color: #555; margin-bottom: 5px; font-style: italic;">
+        Verse 1 → Pre-Chorus → Chorus → Verse 2 → Pre-Chorus → Final Chorus (x3)
+    </div>
+
+    <div style="display: flex; gap: 12px;">
+        <div style="flex: 1; min-width: 0;">
+            <div class="section">
+                <div class="section-title">Verse 1</div>
+                <div class="lyrics"><span class="chord-line">C                   G</span>
+  Tan pronto yo te vi
+<span class="chord-line">Am                F</span>
+   No pude descubrir
+<span class="chord-line">                   G            Am</span>
+El amor a primera vista no funciona en mí
+<span class="chord-line">F              G            C</span>
+  Después de amarte comprendí
+<span class="chord-line">                    G</span>
+Que no estaría tan mal
+<span class="chord-line">Am                   F</span>
+   Probar tu otra mitad
+<span class="chord-line">                         G</span>
+No me importo si arruinaríamos
+<span class="chord-line">      Am</span>
+Nuestra amistad
+<span class="chord-line">F             G             Am</span>
+  No me importo ya que más da</div>
+            </div>
+        </div>
+        <div style="flex: 1; min-width: 0;">
+            <div class="section">
+                <div class="section-title">Verse 2</div>
+                <div class="lyrics"><span class="chord-line">C                  G</span>
+  El tiempo que pasó
+<span class="chord-line">Am                F</span>
+   Resulto aún mejor
+<span class="chord-line">                  G          Am</span>
+Nos conocíamos de antes y sabíamos
+<span class="chord-line">F            G          C</span>
+  Lo que queríamos los dos
+<span class="chord-line">              G</span>
+Entonces el amor
+<span class="chord-line">Am                 F</span>
+   Nos tiene de rehén
+<span class="chord-line">                     G            Am</span>
+Seré tu eterna enamorada y te aseguro que
+<span class="chord-line">F            G            Am</span>
+  Todas las noches te amaré</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Pre-Chorus</div>
+        <div class="lyrics">Eramos tan buenos amigos hasta hoy
+<span class="chord-line">                                  G</span>
+Que yo pobre tu desempeño en el amor
+Me aproveche de que habíamos tomado tanto
+<span class="chord-line">                            Am</span>
+Te fuiste dejando y te agarre
+A pesar de saber que estaba todo mal
+<span class="chord-line">                                  G</span>
+Lo continuamos hasta juntos terminar
+Cuando caímos en lo que estaba pasando
+Te seguí besando y fue</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus</div>
+        <div class="lyrics"><span class="chord-line"> C              G</span>
+Solo tu no necesito más
+<span class="chord-line">         Am</span>
+Te adoraría lo que dura la eternidad
+<span class="chord-line">              F              D/F#</span>
+Debes ser perfecta para, perfecto para
+<span class="chord-line">    G</span>
+Perfecto para mí, mi amor
+<span class="chord-line"> C                 G</span>
+Como fue que de papel cambie
+<span class="chord-line">          Am</span>
+Eras mi amiga y ahora eres mi mujer
+<span class="chord-line">              F            D/F#</span>
+Debes ser perfectamente, exactamente
+<span class="chord-line">     G</span>
+Lo que yo siempre soñé</div>
+    </div>
+
+    <div class="notes">
+        <strong>Final Chorus:</strong> Repeat Chorus x3 — 3rd time: "Debes ser perfecta para" (without ", perfecto para")
+    </div>
+
+    <div class="page-notes"></div>
+</div>
+
+<!-- SONG 6 -->
+<div class="song-page">
+    <div class="header">
+        <div class="song-number">Song 6 of 10</div>
+        <div class="song-title">I Want It That Way</div>
+        <div class="artist">Backstreet Boys</div>
+        <div class="key-info"><span>Key: Cm → F (final)</span></div>
+    </div>
+
+    <div class="song-content">
+    <div class="song-main">
+    <div class="section">
+        <div class="section-title">Intro (Fingerpicking 3x)</div>
+        <div class="lyrics"><span class="chord-line">   Cm              G#    D#</span>
+E|------------------------------------------------|
+B|------8------9p8---------9--------11------------|
+G|--------8--------8--------------8----8----------|
+D|---10-----10----------10------8-----------------|
+A|-------------------11---------------------------|
+E|-8-------------------------11-------------------|</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse 1</div>
+        <div class="lyrics"><span class="chord-line">    Cm       G#D#</span>
+You are, my fire
+<span class="chord-line">    Cm      G#D#</span>
+The one, desire
+<span class="chord-line">    Cm        G# D#</span>
+Believe, when I say
+<span class="chord-line">Cm          A#  D#</span>
+I want it that way</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse 2</div>
+        <div class="lyrics"><span class="chord-line">     Cm       G# D#</span>
+But we, are two worlds
+<span class="chord-line">  Cm           G#   D#</span>
+Apart, can't reach to
+<span class="chord-line">       Cm         G#  D#</span>
+Your heart, when you say
+<span class="chord-line">     Cm          A#  D#</span>
+That I want it that way</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus</div>
+        <div class="lyrics"><span class="chord-line">          G#</span>
+Tell me why
+<span class="chord-line">                      A# Cm</span>
+Ain't nothin' but a heartache
+<span class="chord-line">          G#</span>
+Tell me why
+<span class="chord-line">                     A# Cm</span>
+Ain't nothin' but a mistake
+<span class="chord-line">          G#</span>
+Tell me why
+<span class="chord-line">                A#      D#</span>
+I never wanna hear you say
+<span class="chord-line">Cm          A#  D#</span>
+I want it that way</div>
+    </div>
+
+<div class="section">
+        <div class="section-title">Bridge</div>
+        <div class="lyrics"><span class="chord-line"> Cm</span>
+Now, I can see
+<span class="chord-line">            D#</span>
+That we've fallen apart
+<span class="chord-line">          G#</span>
+From the way that it used
+<span class="chord-line">    Fm   A#</span>
+To be, yeah
+<span class="chord-line">    Cm</span>
+No matter the distance
+<span class="chord-line">   D#</span>
+I want you to know
+<span class="chord-line">       G#                 A#4 A#</span>
+That deep down inside of me</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Final Chorus (Key: F)</div>
+        <div class="lyrics"><span class="chord-line">    G#      A#D#</span>
+You are my fire
+<span class="chord-line">    G#     A#D#</span>
+The one desire
+<span class="chord-line">    G#</span>
+You are, you are
+<span class="chord-line">    A#       D#  Cm  A#</span>
+You are, you are
+<span class="chord-line">                       A#</span>
+(Don't wanna hear you say, yeah)
+
+<span class="chord-line">                      C  Dm</span>
+Ain't nothin' but a heartache
+<span class="chord-line">A#                   C  Dm</span>
+Ain't nothin' but a mistake
+<span class="chord-line">A#              C       F</span>
+I never wanna hear you say
+<span class="chord-line">Dm             C   F</span>
+    I want it that way
+
+<span class="chord-line">          A#</span>
+Tell me why
+<span class="chord-line">                      C  Dm</span>
+Ain't nothin' but a heartache
+<span class="chord-line">          A#</span>
+Tell me why
+<span class="chord-line">                     C  Dm</span>
+Ain't nothin' but a mistake
+<span class="chord-line">          A#</span>
+Tell me why
+<span class="chord-line">                C       F</span>
+I never wanna hear you say
+<span class="chord-line">Dm         C   F</span>
+I want it that way
+
+<span class="chord-line">          A#</span>
+Tell me why
+<span class="chord-line">                      C  Dm</span>
+Ain't nothin' but a heartache
+<span class="chord-line">A#                     C  Dm</span>
+  Ain't nothin' but a mistake
+<span class="chord-line">          A#</span>
+Tell me why
+<span class="chord-line">                C       F</span>
+I never wanna hear you say
+<span class="chord-line">Dm         C   F</span>
+I want it that way
+<span class="chord-line">       Dm         C   F</span>
+'Cause I want it that way</div>
+    </div>
+
+    </div>
+    <div class="song-notes">
+        <div class="note-title">Notas</div>
+    </div>
+    </div>
+</div>
+
+<!-- SONG 7 -->
+<div class="song-page">
+    <div class="header">
+        <div class="song-number">Song 7 of 10</div>
+        <div class="song-title">I'm Not the Only One</div>
+        <div class="artist">Sam Smith</div>
+        <div class="key-info"><span>Key: Ab (G shape)</span> <span>Capo: 1st fret</span></div>
+    </div>
+
+    <div class="song-content">
+    <div class="song-main">
+    <div class="section">
+        <div class="section-title">Intro (Fingerpicking)</div>
+        <div class="lyrics"><span class="chord-line">   G              B7    Em    C</span>
+E|-------------------------7-------3---3---3---|
+B|------3--3-------------8-8-x--8--8---8---8---|
+G|-3h4-----4--4---8-8--x-9-9-x--9--9---9---9---|
+D|---------5------7-7--x-9---x--10-10--10------|
+A|---------x-----------x-7---x--3--3---x-------|
+E|-3-------x------7-7--x---------------x-------|</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse</div>
+        <div class="lyrics"><span class="chord-line">G  B7        Em          C</span>
+  You and me we made a vow
+<span class="chord-line">G      B7       Em      C</span>
+  For better or for worse
+<span class="chord-line">G    B7           Em            C</span>
+  I can't believe you let me down
+<span class="chord-line">          G             D9     G</span>
+But the proof's in the way it hurts</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus</div>
+        <div class="lyrics"><span class="chord-line">     G  B7       Em  C</span>
+You say     I'm crazy
+<span class="chord-line">       G              B7             Em   C</span>
+Cause you don't think I know what you've done
+<span class="chord-line">      G  B7      Em  D9  C</span>
+But when     you call me  baby
+<span class="chord-line">    G              D7(9)  G</span>
+I know I'm not the only   one</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Bridge</div>
+        <div class="lyrics"><span class="chord-line">C                       G</span>
+  I have loved you for many years
+<span class="chord-line"> B7                  Em   D9</span>
+Maybe I am just not enough
+<span class="chord-line">C                            G</span>
+  You've made me realise my deepest fear
+<span class="chord-line">    D7(9)</span>
+By lying and tearing us up</div>
+    </div>
+
+    </div>
+    <div class="song-notes">
+        <div class="note-title">Notas</div>
+    </div>
+    </div>
+</div>
+
+<!-- SONG 8 -->
+<div class="song-page">
+    <div class="header">
+        <div class="song-number">Song 8 of 10</div>
+        <div class="song-title">Rolling in the Deep</div>
+        <div class="artist">Adele</div>
+        <div class="key-info"><span>Key: Cm</span> <span>Capo: none</span></div>
+    </div>
+
+    <div class="song-content">
+    <div class="song-main">
+    <div class="section">
+        <div class="section-title">Verse 1</div>
+        <div class="lyrics"><span class="chord-line">  Cm</span>
+There's a fire
+<span class="chord-line">         Gm</span>
+Starting in my heart
+<span class="chord-line">     Bb</span>
+Reaching a fever pitch
+<span class="chord-line">               Gm             Bb</span>
+It's bringing me out the dark
+<span class="chord-line"> Cm                              Gm</span>
+Finally, i can see you crystal clear
+<span class="chord-line"> Bb</span>
+Go ahead and sell me out
+<span class="chord-line">          Gm                Bb</span>
+And i'll lay your ship bare
+<span class="chord-line"> Cm</span>
+See how i'll leave with
+<span class="chord-line">  Gm</span>
+Every piece of you
+<span class="chord-line"> Bb</span>
+Don't underestimate
+<span class="chord-line">             Gm           Bb</span>
+The things that i will do
+<span class="chord-line">  Cm</span>
+There's a fire
+<span class="chord-line">         Gm</span>
+Starting in my heart
+<span class="chord-line">     Bb</span>
+Reaching a fever pitch
+<span class="chord-line">               Gm             Bb</span>
+It's bringing me out the dark</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Pre-Chorus</div>
+        <div class="lyrics"><span class="chord-line">Ab               Bb</span>
+   The scars of your
+<span class="chord-line">               Gm</span>
+Love remind me of us
+<span class="chord-line">               Ab</span>
+They keep me thinking
+That we almost had it all
+<span class="chord-line">              Bb</span>
+The scars of your love
+<span class="chord-line">                Gm</span>
+They leave me breathless
+<span class="chord-line">              G7</span>
+I can't help feeling</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus</div>
+        <div class="lyrics"><span class="chord-line">                     Cm  Bb</span>
+We could have had it all
+<span class="chord-line">                Ab</span>
+Rolling in the deep
+<span class="chord-line">     Bb             Cm           Bb</span>
+You had my heart inside of your hand
+<span class="chord-line">          Ab</span>
+And you played it
+<span class="chord-line">            Bb</span>
+To the beat</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse 2</div>
+        <div class="lyrics"><span class="chord-line"> Cm                 Gm</span>
+Baby, i have no story to be told
+<span class="chord-line">    Bb</span>
+But i've heard one of you and
+<span class="chord-line">           Gm                 Bb</span>
+I'm gonna make your head burn
+<span class="chord-line">  Cm                      Gm</span>
+Think of me in the depths of your despair
+<span class="chord-line">   Bb</span>
+Making a home down there
+<span class="chord-line">    Gm                       Bb</span>
+As mine sure won't be shared</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Bridge</div>
+        <div class="lyrics">Throw your soul through
+Every open door
+Count your blessings
+To find what you look for
+<span class="chord-line"> Cm</span>
+Turn my sorrow into treasured gold
+You pay me back in kind and
+Reap just what you sow
+
+<span class="chord-line">Cm  Bb                      Ab</span>
+       We could have had it all
+<span class="chord-line">    Bb               Cm  Bb</span>
+We could have had it all
+<span class="chord-line">   Ab                 Bb</span>
+It all, it all it all</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Final Chorus (x2)</div>
+        <div class="lyrics"><span class="chord-line">                     Cm  Bb</span>
+We could have had it all
+<span class="chord-line">                Ab</span>
+Rolling in the deep
+<span class="chord-line">     Bb             Cm           Bb</span>
+You had my heart inside of your hand
+<span class="chord-line">          Ab</span>
+And you played it
+<span class="chord-line">            Bb  Cm</span>
+To the beat</div>
+    </div>
+
+    <div class="notes">
+        <strong>Structure:</strong> Verse 1 → Pre-Chorus → Chorus → Verse 2 → Pre-Chorus → Chorus (x2) → Bridge → Final Chorus (x2)
+    </div>
+
+    </div>
+    <div class="song-notes">
+        <div class="note-title">Notas</div>
+    </div>
+    </div>
+</div>
+
+<!-- SONG 9 -->
+<div class="song-page">
+    <div class="header">
+        <div class="song-number">Song 9 of 10</div>
+        <div class="song-title">Blank Space / Stand By Me (Medley)</div>
+        <div class="artist">Imagine Dragons</div>
+        <div class="key-info"><span>Key: A</span> <span>Capo: none</span></div>
+    </div>
+
+    <div class="song-content">
+    <div class="song-main">
+    <div class="inline-progressions">
+        <div class="section">
+            <div class="section-title">Main Progression</div>
+            <div class="progression">A - F#m - D - E</div>
+        </div>
+        <div class="section">
+            <div class="section-title">Intro</div>
+            <div class="progression">A - F#m - D - E - A</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Blank Space (Verse)</div>
+        <div class="lyrics"><span class="chord-line">A                         F#m</span>
+Nice to meet you, where you been?
+<span class="chord-line">D                              E</span>
+I could show you incredible things</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Blank Space (Chorus)</div>
+        <div class="lyrics"><span class="chord-line">A              F#m</span>
+So it's gonna be forever
+<span class="chord-line">Bm                  D</span>
+Or it's gonna go down in flames
+<span class="chord-line">A                    F#m</span>
+Got a long list of ex-lovers
+<span class="chord-line">Bm                 D</span>
+They'll tell you I'm insane</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Stand By Me (Transition)</div>
+        <div class="lyrics"><span class="chord-line">A              F#m</span>
+When the night has come
+<span class="chord-line">D              E</span>
+And the land is dark
+<span class="chord-line">A                    F#m</span>
+And the moon is the only light we'll see
+<span class="chord-line">D        E        A</span>
+No I won't be afraid</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Stand By Me (Chorus)</div>
+        <div class="lyrics"><span class="chord-line">A                 F#m</span>
+So darling, darling, stand by me
+<span class="chord-line">D    E    A</span>
+Oh stand by me
+<span class="chord-line">D    E         A</span>
+Oh stand, stand by me</div>
+    </div>
+
+    </div>
+    <div class="song-notes">
+        <div class="note-title">Notas</div>
+    </div>
+    </div>
+</div>
+
+<!-- SONG 10 -->
+<div class="song-page">
+    <div class="header">
+        <div class="song-number">Song 10 of 10</div>
+        <div class="song-title">Riptide</div>
+        <div class="artist">Vance Joy</div>
+        <div class="key-info"><span>Key: C</span> <span>Capo: 1st fret (optional)</span></div>
+    </div>
+
+    <div class="song-content">
+    <div class="song-main">
+    <div class="section">
+        <div class="section-title">Intro</div>
+        <div class="progression">Am - G - C (x2)</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse 1</div>
+        <div class="lyrics"><span class="chord-line">Am           G                   C</span>
+I was scared of dentists and the dark
+<span class="chord-line">Am                      G</span>
+I was scared of pretty girl
+<span class="chord-line">      C</span>
+And starting conversations
+<span class="chord-line">    Am        G                  C</span>
+Oh, all my friends are turning green
+<span class="chord-line">            Am       G</span>
+You're the magicians assistant
+<span class="chord-line">           C</span>
+In their dreams</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Bridge</div>
+        <div class="lyrics"><span class="chord-line">Am   G   C</span>
+Ooh, ooh ooh
+<span class="chord-line">Am  G           C</span>
+Ooh,  and they come unstuck</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Chorus</div>
+        <div class="lyrics"><span class="chord-line"> Am    G                   C</span>
+Lady, running down to the riptide
+<span class="chord-line">                   Am</span>
+Taken away to the dark side
+<span class="chord-line">G                C</span>
+I wanna be your left hand man
+<span class="chord-line">   Am        G                       C</span>
+I love you when you're singing that song and
+<span class="chord-line">                      Am</span>
+I got a lump in my throat 'cause
+<span class="chord-line">G                      C</span>
+You're gonna sing the words wrong</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Verse 2</div>
+        <div class="lyrics"><span class="chord-line">  Am                 G</span>
+There's this movie that
+<span class="chord-line">                C</span>
+I think you'll like
+<span class="chord-line">      Am              G</span>
+This guy decides to quit his job
+<span class="chord-line">      C</span>
+And heads to New York City
+<span class="chord-line">      Am       G               C</span>
+This cowboy's running from himself
+<span class="chord-line">      Am              G                C</span>
+And she's been living on the highest shelf</div>
+    </div>
+
+<div class="section">
+        <div class="section-title">Verse 3</div>
+        <div class="lyrics"><span class="chord-line">Am                           G</span>
+I just wanna, I just wanna know
+<span class="chord-line">C                                  F</span>
+If you're gonna, if you're gonna stay
+<span class="chord-line">Am                           G</span>
+I just gotta, I just gotta know
+<span class="chord-line">C                                F</span>
+I can't have it, I can't have it any other way
+<span class="chord-line">Am             G                  C</span>
+I swear she's destined for the screen
+<span class="chord-line">  Am              G</span>
+Closest thing to Michelle Pfeiffer
+<span class="chord-line">  C</span>
+That you've ever seen, oh</div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Final Chorus (x3)</div>
+        <div class="lyrics"><span class="chord-line"> Am    G                   C</span>
+Lady, running down to the riptide
+<span class="chord-line">                   Am</span>
+Taken away to the dark side
+<span class="chord-line">G                C</span>
+I wanna be your left hand man
+<span class="chord-line">   Am        G                       C</span>
+I love you when you're singing that song and
+<span class="chord-line">                      Am</span>
+I got a lump in my throat 'cause
+<span class="chord-line">G                      C</span>
+You're gonna sing the words wrong</div>
+    </div>
+
+    <div class="notes">
+        <strong>Ending:</strong> Last repeat adds extra "I got a lump in my throat 'cause / You're gonna sing the words wrong"
+    </div>
+
+    </div>
+    <div class="song-notes">
+        <div class="note-title">Notas</div>
+    </div>
+    </div>
+</div>
+
+</body>
+</html>
