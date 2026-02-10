@@ -3,7 +3,10 @@ title: I Want It That Way
 artist: Backstreet Boys
 key: "Cm -> F (final)"
 capo:
-layout: standard
+layout: compact
+columns:
+  left: ["Verse 1", "Verse 2", "Chorus", "Bridge"]
+  right: ["Final Chorus (Key: F)"]
 notes:
 ---
 

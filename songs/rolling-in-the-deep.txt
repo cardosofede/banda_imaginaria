@@ -3,38 +3,160 @@ title: Rolling in the Deep
 artist: Adele
 key: Cm
 capo:
-layout: standard
+layout: compact
+columns:
+  left: ["Verse 1", "Pre-Chorus", "Chorus"]
+  right: ["Verse 2", "Pre-Chorus 2", "Chorus 2", "Bridge", "Final Chorus"]
 notes:
 ---
 
-[Progression: Main Chords]
-Cm - Gm - Bb - Ab - G7
-
-[Verse]
-Cm
-There's a fire starting in my heart
-Gm                              Bb
-Reaching a fever pitch and it's bringing me out the dark
-Cm
-Finally, I can see you crystal clear
-Gm                           Bb
-Go ahead and sell me out and I'll lay your ship bare
+[Verse 1]
+  Cm
+There's a fire
+         Gm
+Starting in my heart
+     Bb
+Reaching a fever pitch
+               Gm             Bb
+It's bringing me out the dark
+ Cm                              Gm
+Finally, i can see you crystal clear
+ Bb
+Go ahead and sell me out
+          Gm                Bb
+And i'll lay your ship bare
+ Cm
+See how  i'll leave with
+  Gm
+Every piece of you
+ Bb
+Don't underestimate
+             Gm           Bb
+The things that i will do
+  Cm
+There's a fire
+         Gm
+Starting in my heart
+     Bb
+Reaching a fever pitch
+               Gm             Bb
+It's bringing me out the dark
 
 [Pre-Chorus]
-Ab                      Bb
-See how I'll leave with every piece of you
-Gm                          G7
-Don't underestimate the things that I will do
+Ab               Bb
+   The scars of your
+               Gm
+Love remind me of us
+               Ab
+They keep me thinking
+
+That we almost had it all
+              Bb
+The scars of your love
+                Gm
+They leave me breathless
+              G7
+I can't help feeling
 
 [Chorus]
-Cm        Bb
+                     Cm  Bb
 We could have had it all
-Ab               Bb
+                Ab
 Rolling in the deep
-Cm                    Bb
+     Bb             Cm           Bb
 You had my heart inside of your hand
-Ab                  Bb       Cm
-And you played it to the beat
+          Ab
+And you played it
+            Bb
+To the beat
 
-[Progression: Bridge]
-Ab - Bb - Cm (build intensity)
+[Verse 2]
+ Cm                 Gm
+Baby, i have no story to be told
+    Bb
+But i've heard one of you and
+           Gm                 Bb
+I'm gonna make your head burn
+  Cm                      Gm
+Think of me in the depths of your despair
+   Bb
+Making a home down there
+    Gm                       Bb
+As mine sure won't be shared
+
+[Pre-Chorus 2]
+Ab               Bb
+   The scars of your
+               Gm
+Love remind me of us
+               Ab
+They keep me thinking
+
+That we almost had it all
+              Bb
+The scars of your love
+                Gm
+They leave me breathless
+              G7
+I can't help feeling
+
+[Chorus 2]
+                     Cm  Bb
+We could have had it all
+                Ab
+Rolling in the deep
+     Bb             Cm           Bb
+You had my heart inside of your hand
+          Ab
+And you played it
+            Bb
+To the beat
+                     Ab  Bb
+We could have had it all
+                Cm  Bb
+Rolling in the deep
+                    Ab
+You had my heart inside of your hand
+          Bb
+And you played it
+
+To the beat
+
+[Bridge]
+Throw your soul through
+Every open door
+Count your blessings
+To find what you look for
+ Cm
+Turn my sorrow into treasured gold
+You pay me back in kind and
+Reap just what you sow
+Cm  Bb                      Ab
+       We could have had it all
+    Bb               Cm  Bb
+We could have had it all
+   Ab                 Bb
+It all, it all it all
+
+[Final Chorus]
+                     Cm  Bb
+We could have had it all
+                Ab
+Rolling in the deep
+     Bb             Cm           Bb
+You had my heart inside of your hand
+          Ab
+And you played it
+            Bb
+To the beat
+
+                     Cm  Bb
+We could have had it all
+                Ab
+Rolling in the deep
+     Bb             Cm           Bb
+You had my heart inside of your hand
+          Ab
+And you played it
+            Bb  Cm
+To the beat

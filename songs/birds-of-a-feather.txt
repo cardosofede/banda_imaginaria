@@ -4,10 +4,9 @@ artist: Billie Eilish
 key: D
 capo:
 layout: compact
-notes: "Pre-Chorus*: 2nd time: \"Might not be long...\" (no \"It\"), adds \"Don't wanna say goodbye\" (D7M). Final Chorus: Chorus with Chorus 2 lines interleaved as backing vocals, then Outro."
-structure: "Verse 1 -> Chorus -> Pre-Chorus -> Chorus 2 -> Verse 2 -> Pre-Chorus* -> Final Chorus -> Outro"
-side_by_side:
-  - ["Verse 1", "Verse 2"]
+columns:
+  left: ["Verse 1", "Chorus 1", "Pre-Chorus", "Chorus 2"]
+  right: ["Verse 2", "Pre-Chorus 2", "Chorus 3", "Final"]
 ---
 
 [Verse 1]
@@ -25,9 +24,48 @@ If you go, I'm goin' too, uh
 'Cause it was always you (Alright)
                      Em7
 And if I'm turnin' blue
+
 Please don't save me
                  A7(4)           A7
 Nothin' left to lose without my baby
+
+[Chorus 1]
+D7M
+    Birds of a feather
+
+We should stick together
+    B2(7)
+I know
+
+I said I'd never think
+
+I wasn't better alone
+Em7
+    Can't change the weather
+
+Might not be forever
+       A7(4)
+But if it's forever
+
+It's even better
+
+[Pre-Chorus]
+D7M                                   B2(7)
+    And I don't know what I'm cryin' for
+                                Em7
+I don't think I could love you more
+                                 A7(4)
+It might not be long, but, baby, I
+
+[Estribillo 2]
+                                   D7M
+I'll love you 'til the day that I die
+                     B2(7)
+'Til the day that I die
+                         Em7
+'Til the light leaves my eyes
+                     A7(4)
+'Til the day that I die
 
 [Verse 2]
                D7M
@@ -47,38 +85,35 @@ Say you don't see it, your mind's polluted
                 A7(4)          A7
 Say you wanna quit, don't be stupid
 
-[Chorus]
-D7M
-    Birds of a feather, we should stick together
-    B2(7)
-I know, I said I'd never think I wasn't better alone
-Em7
-    Can't change the weather, might not be forever
-       A7(4)
-But if it's forever, it's even better
-
-[Pre-Chorus]
+[Pre-Chorus 2]
 D7M                                   B2(7)
     And I don't know what I'm cryin' for
                                 Em7
 I don't think I could love you more
-                                 A7(4)
-It might not be long, but, baby, I
+                              A7(4)
+Might not be long, but, baby, I
+                     D7M
+Don't wanna say goodbye
 
-[Chorus 2]
-                                   D7M
-I'll love you 'til the day that I die
-                     B2(7)
-'Til the day that I die
-                         Em7
-'Til the light leaves my eyes
-                     A7(4)
-'Til the day that I die
+[Chorus 3]
+Birds of a feather, we should stick together
+    B2(7)
+I know ('Til the day that I die)
+                                         Em7
+I said I'd never think I wasn't better alone
 
-[Outro]
+('Til the light leaves my eyes)
+
+Can't change the weather, might not be forever
+A7(4)
+      ('Til the day that I die)
+But if it's forever, it's even better
+
 D7M                        B2(7)
     I knew you in another life
                                Em7
 You had that same look in your eyes
                               A7(4)
 I love you, don't act so surprised
+
+[Final] D7M  B2(7)  Em7  A7(4)

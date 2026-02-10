@@ -1,62 +1,84 @@
 ---
 title: Riptide
 artist: Vance Joy
-key: C
+key: Db
 capo: 1st fret (optional)
-layout: standard
-notes: "Ending: Last repeat adds extra \"I got a lump in my throat 'cause / You're gonna sing the words wrong\""
+layout: compact
+columns:
+  left: ["Intro", "Verse 1", "Bridge", "Chorus", "Verse 2"]
+  right: ["Bridge2", "Chorus2", "Verse 3", "Final Chorus (x3)"]
 ---
 
 [Progression: Intro]
 Am - G - C (x2)
 
 [Verse 1]
-Am           G                   C
+A#m          G#                  C#
 I was scared of dentists and the dark
-Am                      G
+A#m                     G#
 I was scared of pretty girl
-      C
+      C#
 And starting conversations
-    Am        G                  C
+    A#m       G#                 C#
 Oh, all my friends are turning green
-            Am       G
+            A#m      G#
 You're the magicians assistant
-           C
+           C#
 In their dreams
 
 [Bridge]
-Am   G   C
+A#m  G#  C#
 Ooh, ooh ooh
-Am  G           C
+A#m G#          C#
 Ooh,  and they come unstuck
 
 [Chorus]
- Am    G                   C
+ A#m   G#                  C#
 Lady, running down to the riptide
-                   Am
+                   A#m
 Taken away to the dark side
-G                C
+G#               C#
 I wanna be your left hand man
-   Am        G                       C
+   A#m       G#                      C#
 I love you when you're singing that song and
-                      Am
+                      A#m
 I got a lump in my throat 'cause
-G                      C
+G#                     C#
 You're gonna sing the words wrong
 
 [Verse 2]
-  Am                 G
+  A#m                G#
 There's this movie that
-                C
+                C#
 I think you'll like
-      Am              G
+      A#m             G#
 This guy decides to quit his job
-      C
+      C#
 And heads to New York City
-      Am       G               C
+      A#m      G#              C#
 This cowboy's running from himself
-      Am              G                C
+      A#m             G#               C#
 And she's been living on the highest shelf
+
+[Bridge2]
+A#m  G#  C#
+Ooh, ooh ooh
+A#m G#          C#
+Ooh,  and they come unstuck
+
+[Chorus2]
+ A#m   G#                  C#
+Lady, running down to the riptide
+                   A#m
+Taken away to the dark side
+G#               C#
+I wanna be your left hand man
+   A#m       G#                      C#
+I love you when you're singing that song and
+                      A#m
+I got a lump in my throat 'cause
+G#                     C#
+You're gonna sing the words wrong
 
 [Verse 3]
 Am                           G

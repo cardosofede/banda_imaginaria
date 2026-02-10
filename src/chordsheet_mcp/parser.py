@@ -60,6 +60,7 @@ class Song:
     layout: str = "standard"
     notes: str = ""
     side_by_side: list[list[str]] = field(default_factory=list)
+    columns: dict[str, list[str]] = field(default_factory=dict)
     structure: str = ""
     sections: list[Section] = field(default_factory=list)
     raw_metadata: dict = field(default_factory=dict)
@@ -92,6 +93,9 @@ def parse_song(text: str) -> Song:
             side = meta.get("side_by_side", [])
             if side:
                 song.side_by_side = side
+            columns = meta.get("columns", {})
+            if columns:
+                song.columns = columns
             content_start = end_idx + 1
 
     # Parse sections from body

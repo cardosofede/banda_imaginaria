@@ -3,7 +3,10 @@ title: Can't Help Falling in Love
 artist: Elvis Presley
 key: D
 capo: 2nd fret (C form)
-layout: standard
+layout: compact
+columns:
+  left: ["Verse 1", "Verse 2"]
+  right: ["Bridge", "Verse 3"]
 notes:
 ---
 

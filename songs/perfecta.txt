@@ -4,10 +4,9 @@ artist: Miranda!
 key: C
 capo:
 layout: compact
-notes: "Final Chorus: Repeat Chorus x3 -- 3rd time: \"Debes ser perfecta para\" (without \", perfecto para\")"
-structure: "Verse 1 -> Pre-Chorus -> Chorus -> Verse 2 -> Pre-Chorus -> Final Chorus (x3)"
-side_by_side:
-  - ["Verse 1", "Verse 2"]
+columns:
+  left: ["Verse 1", "Pre-Chorus", "Chorus"]
+  right: ["Verse 2", "Pre-Chorus", "Final Chorus x2"]
 ---
 
 [Verse 1]
@@ -16,60 +15,47 @@ C                   G
 Am                F
    No pude descubrir
                    G            Am
-El amor a primera vista no funciona en mi
+El amor a primera vista no funciona en mí
 F              G            C
-  Despues de amarte comprendi
+  Después de amarte comprendí
+
                     G
-Que no estaria tan mal
+Que no estaría tan mal
 Am                   F
    Probar tu otra mitad
                          G
-No me importo si arruinariamos
+No me importo si arruinaríamos
       Am
 Nuestra amistad
 F             G             Am
-  No me importo ya que mas da
-
-[Verse 2]
-C                  G
-  El tiempo que paso
-Am                F
-   Resulto aun mejor
-                  G          Am
-Nos conociamos de antes y sabiamos
-F            G          C
-  Lo que queriamos los dos
-              G
-Entonces el amor
-Am                 F
-   Nos tiene de rehen
-                     G            Am
-Sere tu eterna enamorada y te aseguro que
-F            G            Am
-  Todas las noches te amare
+  No me importo ya que más da
 
 [Pre-Chorus]
 Eramos tan buenos amigos hasta hoy
                                   G
-Que yo pobre tu desempeno en el amor
-Me aproveche de que habiamos tomado tanto
+Que yo pobre tu desempeño en el amor
+
+Me aproveche de que habíamos tomado tanto
                             Am
 Te fuiste dejando y te agarre
+
 A pesar de saber que estaba todo mal
                                   G
 Lo continuamos hasta juntos terminar
-Cuando caimos en lo que estaba pasando
-Te segui besando y fue
+
+Cuando caímos en lo que estaba pasando
+
+Te seguí besando y fue
 
 [Chorus]
  C              G
-Solo tu no necesito mas
+Solo tu no necesito más
          Am
-Te adoraria lo que dura la eternidad
+Te adoraría lo que dura la eternidad
               F              D/F#
 Debes ser perfecta para, perfecto para
     G
-Perfecto para mi, mi amor
+Perfecto para mí, mi amor
  C                 G
 Como fue que de papel cambie
           Am
@@ -77,4 +63,58 @@ Eras mi amiga y ahora eres mi mujer
               F            D/F#
 Debes ser perfectamente, exactamente
      G
-Lo que yo siempre sone
+Lo que yo siempre soñé
+
+[Verse 2]
+C                  G
+  El tiempo que pasó
+Am                F
+   Resulto aún mejor
+                  G          Am
+Nos conocíamos de antes y sabíamos
+F            G          C
+  Lo que queríamos los dos
+
+              G
+Entonces el amor
+Am                 F
+   Nos tiene de rehén
+                     G            Am
+Seré tu eterna enamorada y te aseguro que
+F            G            Am
+  Todas las noches te amaré
+
+[Pre-Chorus]
+Eramos tan buenos amigos hasta hoy
+                                  G
+Que yo pobre tu desempeño en el amor
+
+Me aproveche de que habíamos tomado tanto
+                            Am
+Te fuiste dejando y te agarre
+
+A pesar de saber que estaba todo mal
+                                  G
+Lo continuamos hasta juntos terminar
+
+Cuando caímos en lo que estaba pasando
+
+Te seguí besando y fue
+
+[Final Chorus x2]
+ C              G
+Solo tu no necesito más
+         Am
+Te adoraría lo que dura la eternidad
+              F              D/F#
+Debes ser perfecta para, perfecto para
+    G
+Perfecto para mí, mi amor
+ C                 G
+Como fue que de papel cambie
+          Am
+Eras mi amiga y ahora eres mi mujer
+              F            D/F#
+Debes ser perfectamente, exactamente
+     G
+Lo que yo siempre soñé

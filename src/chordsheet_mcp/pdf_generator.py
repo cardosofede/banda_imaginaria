@@ -84,7 +84,7 @@ class SetlistPDF(FPDF):
         section_size = COMPACT_SECTION_TITLE_SIZE if compact else SECTION_TITLE_SIZE
         body_size = COMPACT_BODY_SIZE if compact else BODY_SIZE
         note_size = COMPACT_NOTE_SIZE if compact else NOTE_SIZE
-        line_h = 4.0 if compact else 5.0
+        line_h = 3.8 if compact else 5.0
 
         # Song number
         self._set_font_sans("", SONG_NUM_SIZE if not compact else 10)
@@ -124,25 +124,30 @@ class SetlistPDF(FPDF):
             self.cell(CONTENT_W, 4, song.structure, align="C", new_x="LMARGIN", new_y="NEXT")
             self.ln(2)
 
-        # Build side-by-side map: section_name -> group_index
-        side_by_side_map: dict[str, int] = {}
-        for group_idx, group in enumerate(song.side_by_side):
-            for name in group:
-                side_by_side_map[name] = group_idx
+        # Check if using new column layout
+        if song.columns and (song.columns.get("left") or song.columns.get("right")):
+            self._render_columns(song, section_size, body_size, line_h, compact)
+        else:
+            # Use legacy side-by-side rendering
+            # Build side-by-side map: section_name -> group_index
+            side_by_side_map: dict[str, int] = {}
+            for group_idx, group in enumerate(song.side_by_side):
+                for name in group:
+                    side_by_side_map[name] = group_idx
 
-        # Render sections
-        rendered_groups: set[int] = set()
-        for section in song.sections:
-            group_idx = side_by_side_map.get(section.name)
-            if group_idx is not None:
-                if group_idx in rendered_groups:
-                    continue  # Already rendered as part of a group
-                rendered_groups.add(group_idx)
-                group_names = song.side_by_side[group_idx]
-                group_sections = [s for s in song.sections if s.name in group_names]
-                self._render_side_by_side(group_sections, section_size, body_size, line_h, compact)
-            else:
-                self._render_section(section, section_size, body_size, line_h, compact)
+            # Render sections
+            rendered_groups: set[int] = set()
+            for section in song.sections:
+                group_idx = side_by_side_map.get(section.name)
+                if group_idx is not None:
+                    if group_idx in rendered_groups:
+                        continue  # Already rendered as part of a group
+                    rendered_groups.add(group_idx)
+                    group_names = song.side_by_side[group_idx]
+                    group_sections = [s for s in song.sections if s.name in group_names]
+                    self._render_side_by_side(group_sections, section_size, body_size, line_h, compact)
+                else:
+                    self._render_section(section, section_size, body_size, line_h, compact)
 
         # Notes at bottom
         if song.notes:
@@ -212,12 +217,14 @@ class SetlistPDF(FPDF):
                 self._render_section(s, section_size, body_size, line_h, compact)
             return
 
-        col_w = (CONTENT_W - 5) / 2  # 5mm gap
+        col_w = (CONTENT_W - 6) / 2  # 6mm gap for better separation
         start_y = self.get_y()
+        col_heights = []
 
         for col_idx, section in enumerate(sections[:2]):
-            x = MARGIN + col_idx * (col_w + 5)
+            x = MARGIN + col_idx * (col_w + 6)
             self.set_xy(x, start_y)
+            section_start_y = start_y
 
             # Section title
             self._set_font_sans("B", section_size)
@@ -235,13 +242,113 @@ class SetlistPDF(FPDF):
                 else:
                     self._set_font_mono("", body_size)
                     self.set_text_color(*BLACK)
-                # Truncate if too wide for column
                 self.cell(col_w, line_h, line, new_x="LEFT", new_y="NEXT")
+            
+            # Track this column's height
+            col_heights.append(self.get_y())
 
         # Move Y past the tallest column
-        max_y = self.get_y()
+        max_y = max(col_heights) if col_heights else self.get_y()
         self.set_xy(MARGIN, max_y)
-        self.ln(2 if compact else 4)
+        self.ln(1 if compact else 2)
+
+    def _render_columns(
+        self, song: Song, section_size: float, body_size: float, line_h: float, compact: bool
+    ) -> None:
+        """Render sections in two columns with independent vertical flow."""
+        col_w = (CONTENT_W - 6) / 2  # 6mm gap between columns for more text space
+        left_sections = song.columns.get("left", [])
+        right_sections = song.columns.get("right", [])
+        
+        # Create section lookup
+        section_map = {s.name: s for s in song.sections}
+        
+        start_y = self.get_y()
+        left_y = start_y
+        right_y = start_y
+        
+        # Render left column
+        max_left_sections = len(left_sections)
+        max_right_sections = len(right_sections)
+        max_sections = max(max_left_sections, max_right_sections)
+        
+        for i in range(max_sections):
+            # Render left section if available
+            if i < max_left_sections:
+                section_name = left_sections[i]
+                if section_name in section_map:
+                    section = section_map[section_name]
+                    self.set_xy(MARGIN, left_y)
+                    self._render_single_section_in_column(section, section_size, body_size, line_h, compact, col_w)
+                    left_y = self.get_y()
+            
+            # Render right section if available
+            if i < max_right_sections:
+                section_name = right_sections[i]
+                if section_name in section_map:
+                    section = section_map[section_name]
+                    self.set_xy(MARGIN + col_w + 6, right_y)
+                    self._render_single_section_in_column(section, section_size, body_size, line_h, compact, col_w)
+                    right_y = self.get_y()
+        
+        # Set final Y position past both columns
+        final_y = max(left_y, right_y)
+        self.set_xy(MARGIN, final_y)
+        self.ln(2 if compact else 3)
+
+    def _render_single_section_in_column(
+        self, section: Section, section_size: float, body_size: float, line_h: float, compact: bool, col_w: float
+    ) -> None:
+        """Render a single section within a column."""
+        current_x = self.get_x()
+        
+        # Section title
+        self._set_font_sans("B", section_size)
+        self.set_text_color(*SECTION_COLOR)
+        self.cell(col_w, section_size * 0.5, section.name.upper(), new_x="LEFT", new_y="NEXT")
+        self.set_x(current_x)
+        self.ln(1 if compact else 2)
+
+        if section.section_type == "progression":
+            # Single-line chord progression
+            self._set_font_mono("B", body_size + 1)
+            self.set_text_color(*CHORD_COLOR)
+            text = " ".join(section.lines).strip()
+            self.cell(col_w, line_h, text, new_x="LEFT", new_y="NEXT")
+            self.set_text_color(*BLACK)
+            self.ln(2 if compact else 4)
+            return
+
+        if section.section_type == "tab":
+            self._set_font_mono("", body_size)
+            self.set_text_color(*BLACK)
+            for line in section.lines:
+                self.set_x(current_x)
+                self.cell(col_w, line_h, line, new_x="LEFT", new_y="NEXT")
+            self.ln(2 if compact else 4)
+            return
+
+        # Normal section: chord lines + lyrics
+        for line in section.lines:
+            self.set_x(current_x)
+            # Handle inline note blocks
+            if line.startswith("{note}") and line.endswith("{/note}"):
+                note_text = line[6:-7]
+                self._set_font_sans("I", body_size - 1)
+                self.set_text_color(*GRAY)
+                self.multi_cell(col_w, line_h, note_text)
+                continue
+
+            if is_chord_line(line):
+                self._set_font_mono("B", body_size)
+                self.set_text_color(*CHORD_COLOR)
+            else:
+                self._set_font_mono("", body_size)
+                self.set_text_color(*BLACK)
+            
+            self.cell(col_w, line_h, line, new_x="LEFT", new_y="NEXT")
+
+        self.ln(2 if compact else 3)
 
 
 def generate_setlist_pdf(setlist_slug: str) -> Path:

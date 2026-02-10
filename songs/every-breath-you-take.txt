@@ -2,7 +2,10 @@
 title: Every Breath You Take
 artist: The Police
 key: A
-layout: standard
+layout: compact
+columns:
+  left: ["Primera Parte", "Segunda Parte", "Puente"]
+  right: ["Tercera Parte", "Interludio", "Puente", "Cuarta Parte"]
 notes:
 ---
 
